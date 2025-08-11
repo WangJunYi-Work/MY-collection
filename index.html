@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Wang Jun Yi 攝影/剪輯/企劃 作品集</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC&display=swap" rel="stylesheet" />
+<style>
+body { font-family: 'Noto Sans TC', Arial, sans-serif; margin: 0; background: #fff; color: #333; line-height: 1.7; }
+header { position: sticky; top: 0; background: #fff; border-bottom: 3px solid #D4AA00; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; z-index: 10;}
+.logo { font-weight: bold; font-size: 1.5rem; color:#222;}
+nav ul { display: flex; list-style: none; margin: 0; padding: 0; gap: 1rem;}
+nav a { text-decoration: none; font-weight: 600; color: #333; padding: 0.3rem 0.6rem; border-bottom: 3px solid transparent; transition: all 0.3s;}
+nav a:hover, nav a.active { color: #D4AA00; border-bottom: 3px solid #D4AA00; }
+main { max-width: 1100px; margin: auto; padding: 2rem 1rem;}
+section { margin-bottom: 3rem; }
+h2 { border-left: 8px solid #D4AA00; padding-left: 10px; margin-bottom: 1.2rem; }
+h3 { margin-top: 1.1rem; margin-bottom: .7rem; cursor: pointer; user-select:none; color: #005f99;}
+.bio-flex { display: flex; gap: 2.2rem; align-items: flex-start; flex-wrap: wrap;}
+.bio-img { flex:0 0 170px; }
+.bio-img img { width:170px; max-width:100%; border-radius:13px; box-shadow:0 2px 10px rgba(0,0,0,0.08);}
+.bio-content { flex:1; min-width: 260px;}
+.profile-section, .experience-section, .bio-section { background: #f9f9f9; padding: 1.1rem 2rem; border-radius: 10px; box-shadow: 0 2px 6px rgba(0,0,0,0.06);}
+.profile-section p, .experience-section p, .bio-section p, .profile-section li, .experience-section li { line-height: 1.7; }
+.profile-section ul, .experience-section ul { padding-left: 22px; margin: 0; list-style-type: disc; }
+.works-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(236px,1fr)); gap: 1.5rem;}
+.work-card { background: #fff; border-radius: 13px; overflow: hidden; box-shadow:0 2px 8px rgba(0,0,0,0.08); transform: translateY(22px); opacity:0; transition:all 0.6s;}
+.work-card.visible { transform: translateY(0); opacity: 1;}
+.work-card img { width:100%; display:block; border-radius: 13px 13px 0 0; }
+.title { padding: .75rem; font-weight:bold; text-align:center; word-break:break-all; }
+.work-card:hover { transform: scale(1.035); box-shadow: 0 8px 24px rgba(0,0,0,0.12); }
+.hidden { display:none; }
+.toggle-arrow {display:inline; margin-left:.4em; color:#666; font-size:90%;}
+footer { background: #fdf6e3; padding: 1.5rem; text-align: center;}
+footer a { color: #D4AA00; font-weight: bold; text-decoration: none;}
+footer a:hover { text-decoration: underline;}
+
+@media (max-width: 800px) {
+  main {padding: 1.3rem .7rem;}
+  .bio-flex { flex-direction: column; gap: 1.2rem;}
+  .bio-img { margin:auto;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Wang Jun Yi 攝影/剪輯/企劃</div>
+  <nav>
+    <ul>
+      <li><a href="#bio" class="active">自傳</a></li>
+      <li><a href="#profile">個人資料</a></li>
+      <li><a href="#experience">工作經歷</a></li>
+      <li><a href="#portfolio">作品集</a></li>
+      <li><a href="#media">完整影音區</a></li>
+      <li><a href="#contact">聯絡我</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section id="bio" class="bio-section">
+    <div class="bio-flex">
+      <div class="bio-img">
+        <img src="345690244_3657100847909619_4900681287614741795_n.jpg" alt="個人照片" />
+      </div>
+      <div class="bio-content">
+        <h2>來自台中海線的追夢者</h2>
+        <p><strong>個人特色：</strong>奇怪的水瓶座可以創造許多有趣活潑的風格</p>
+        <p>我叫王竣毅，從事影音製作與攝影剪輯領域已有超過兩年的實務經驗。</p>
+        <p>我將所學專業與熱情投入多個影音製作專案，尤其著重於影片的策劃、拍攝和後製剪輯。</p>
+        <p>工作中我不僅精通 Adobe Premiere、After Effects、Photoshop 等剪輯及設計軟體，也熟悉 OBS 直播技術，能夠從拍攝、剪輯到直播全方位支援團隊需求。</p>
+        <p>我深刻理解觀眾的觀看習慣與流行趨勢，並會運用影像節奏與特效增強影片吸引力。同時，我注重團隊溝通與執行力，善於在有限時間內高效率完成高品質的影片作品。</p>
+        <p>我希望未來能持續參與更多有趣且具挑戰性的創作項目，發揮專業剪輯及攝影技能，也期待能與團隊一起成長並突破自我，不斷推進影音製作的極限。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="profile" class="profile-section">
+    <h2>個人資料</h2>
+    <p><strong>姓名：</strong>王竣毅 (wang jun yi)</p>
+    <p><strong>聯絡方式：</strong>workpure01@gmail.com｜0985-431-526</p>
+    <p><strong>性別／生日：</strong>男｜1998/01/23</p>
+    <p><strong>通訊地址：</strong>新北市中和區</p>
+    <p><strong>學歷：</strong>大葉大學 傳播藝術系 大學畢業</p>
+    <p><strong>駕駛執照：</strong>普通重型機車駕照、普通小型車駕照</p>
+    <p><strong>交通工具：</strong>普通重型機車</p>
+    <p><strong>就業狀態：</strong>就職中(如需面試可安排時間)</p>
+  </section>
+
+  <section id="experience" class="experience-section">
+    <h2>工作經歷</h2>
+    <ul>
+      <li>
+        <strong>節目剪輯師</strong>，隨身遊戲股份有限公司，2023/12~2024/9<br />
+        <em>工作內容：</em>剪輯麥卡貝相關影片
+      </li>
+      <li>
+        <strong>管理師-攝影剪輯師</strong>，晶碩光學股份有限公司，2022/9~2023/8<br />
+        <em>工作內容：</em>負責拍攝YT影片，操作OBS直播，品牌廣告，晶澈選品直播，剪輯YouTube影片，剪輯晶澈女孩個人短影片，參與企劃討論
+      </li>
+      <li>
+        <strong>影片製作設計人員</strong>，台中文心森林秀泰百貨_威特家電有限公司，2020/8~2021/2<br />
+        <em>工作內容：</em>負責前期拍攝，後製剪輯，設計版面與規劃活動企劃，FB 小編
+      </li>
+      <li>
+        <strong>平面設計∕美編人員</strong>，員林京華婚紗，2017/6~2020/6<br />
+        <em>工作內容：</em>編輯相簿美編、照片修圖、送件、拍攝店內婚紗衣物照
+      </li>
+    </ul>
+    <p><strong>專業技能：</strong>Premiere、After Effects、各式影片剪接後製、Adobe Photoshop、廣告企劃案╱文案撰寫、電腦排版設計、OBS 直播</p>
+    <p><strong>證照：</strong>乙級印前製程技術士、丙級印前製程技術士(圖文組版)、Magix 音樂製作者</p>
+  </section>
+
+  <section id="portfolio">
+    <h2>作品集</h2>
+
+    <h3 onclick="toggleSection('youtube-works')">YouTube 影片作品 (點擊展開/收合) <span class="toggle-arrow">&#9654;</span></h3>
+    <div id="youtube-works" class="works-grid hidden">
+      <!-- 木曜4超玩 -->
+      <div class="work-card">
+        <a href="https://youtu.be/EmQbdmUlIxg?feature=shared" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/EmQbdmUlIxg/hqdefault.jpg" alt="木曜4超玩影片" />
+          <div class="title">https://youtu.be/EmQbdmUlIxg?feature=shared</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/llS5hmcuaZU?si=Hshgkdtw-k367EMe" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/llS5hmcuaZU/hqdefault.jpg" alt="木曜4超玩影片" />
+          <div class="title">https://youtu.be/llS5hmcuaZU?si=Hshgkdtw-k367EMe</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://www.youtube.com/watch?v=YgoXAfikfqU" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/YgoXAfikfqU/hqdefault.jpg" alt="木曜4超玩影片" />
+          <div class="title">https://www.youtube.com/watch?v=YgoXAfikfqU</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://www.youtube.com/watch?v=WVnPnS4pXVo" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/WVnPnS4pXVo/hqdefault.jpg" alt="木曜4超玩影片" />
+          <div class="title">https://www.youtube.com/watch?v=WVnPnS4pXVo</div>
+        </a>
+      </div>
+
+      <!-- 泱泱個人頻道 -->
+      <div class="work-card">
+        <a href="https://youtu.be/xHQzT5Z5ArY?feature=shared" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/xHQzT5Z5ArY/hqdefault.jpg" alt="泱泱影片" />
+          <div class="title">https://youtu.be/xHQzT5Z5ArY?feature=shared</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/A0Dmuwk5b70?feature=shared" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/A0Dmuwk5b70/hqdefault.jpg" alt="泱泱影片" />
+          <div class="title">https://youtu.be/A0Dmuwk5b70?feature=shared</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/gacEgc8Yl7o?feature=shared" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/gacEgc8Yl7o/hqdefault.jpg" alt="泱泱影片" />
+          <div class="title">https://youtu.be/gacEgc8Yl7o?feature=shared</div>
+        </a>
+      </div>
+
+      <!-- 阿部個人頻道 -->
+      <div class="work-card">
+        <a href="https://youtu.be/O3gXbugNc7I?feature=shared" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/O3gXbugNc7I/hqdefault.jpg" alt="阿部影片" />
+          <div class="title">https://youtu.be/O3gXbugNc7I?feature=shared</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/4RSl2bvSDEU?feature=shared" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/4RSl2bvSDEU/hqdefault.jpg" alt="阿部影片" />
+          <div class="title">https://youtu.be/4RSl2bvSDEU?feature=shared</div>
+        </a>
+      </div>
+
+      <!-- 丘涵個人頻道 -->
+      <div class="work-card">
+        <a href="https://www.youtube.com/watch?v=VQaGcvYEgmY" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/VQaGcvYEgmY/hqdefault.jpg" alt="丘涵影片" />
+          <div class="title">https://www.youtube.com/watch?v=VQaGcvYEgmY</div>
+        </a>
+      </div>
+
+      <!-- 現在宅知道 -->
+      <div class="work-card">
+        <a href="https://youtu.be/BwcGSAqjrs4?feature=shared" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/BwcGSAqjrs4/hqdefault.jpg" alt="現在宅知道影片" />
+          <div class="title">https://youtu.be/BwcGSAqjrs4?feature=shared</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/SIxL1KkSl-I?feature=shared" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/SIxL1KkSl-I/hqdefault.jpg" alt="現在宅知道影片" />
+          <div class="title">https://youtu.be/SIxL1KkSl-I?feature=shared</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/Dyih7rCa8SY?feature=shared" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/Dyih7rCa8SY/hqdefault.jpg" alt="現在宅知道影片" />
+          <div class="title">https://youtu.be/Dyih7rCa8SY?feature=shared</div>
+        </a>
+      </div>
+
+      <!-- 麥卡貝運動 -->
+      <div class="work-card">
+        <a href="https://youtu.be/k7D9VMHM0BY?feature=shared" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/k7D9VMHM0BY/hqdefault.jpg" alt="麥卡貝運動" />
+          <div class="title">https://youtu.be/k7D9VMHM0BY?feature=shared</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/7N0OkVwiGJk?feature=shared" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/7N0OkVwiGJk/hqdefault.jpg" alt="麥卡貝運動" />
+          <div class="title">https://youtu.be/7N0OkVwiGJk?feature=shared</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/eO2tdTRsaSk?feature=shared" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/eO2tdTRsaSk/hqdefault.jpg" alt="麥卡貝運動" />
+          <div class="title">https://youtu.be/eO2tdTRsaSk?feature=shared</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://www.youtube.com/watch?v=eVdJN43IYSQ" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/eVdJN43IYSQ/hqdefault.jpg" alt="麥卡貝運動" />
+          <div class="title">https://www.youtube.com/watch?v=eVdJN43IYSQ</div>
+        </a>
+      </div>
+
+      <!-- 晶碩影音分類 -->
+      <div class="work-card">
+        <a href="https://youtu.be/iYj5vUP9Na0?si=HCcdbs4Npf60-azP" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/iYj5vUP9Na0/hqdefault.jpg" alt="晶碩影音分類" />
+          <div class="title">https://youtu.be/iYj5vUP9Na0?si=HCcdbs4Npf60-azP</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/bPZPVv8CIFw?si=ck30QfKkhg6lJUl7" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/bPZPVv8CIFw/hqdefault.jpg" alt="晶碩影音分類" />
+          <div class="title">https://youtu.be/bPZPVv8CIFw?si=ck30QfKkhg6lJUl7</div>
+        </a>
+      </div>
+
+      <!-- 晶碩廣告 -->
+      <div class="work-card">
+        <a href="https://youtu.be/sOBbQ37xt74?si=Nx0iF24u7nXo26GQ" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/sOBbQ37xt74/hqdefault.jpg" alt="晶碩廣告" />
+          <div class="title">https://youtu.be/sOBbQ37xt74?si=Nx0iF24u7nXo26GQ</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/5Mqqe6ssmvA?si=0O2VdpPvGjWuYu5W" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/5Mqqe6ssmvA/hqdefault.jpg" alt="晶碩廣告" />
+          <div class="title">https://youtu.be/5Mqqe6ssmvA?si=0O2VdpPvGjWuYu5W</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/tgaYyeAcEpI?si=_1l4XbMsM56HtMou" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/tgaYyeAcEpI/hqdefault.jpg" alt="晶碩廣告" />
+          <div class="title">https://youtu.be/tgaYyeAcEpI?si=_1l4XbMsM56HtMou</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/XznRcCAlp7Y?si=SihGrG1CDa-tZjMU" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/XznRcCAlp7Y/hqdefault.jpg" alt="晶碩廣告" />
+          <div class="title">https://youtu.be/XznRcCAlp7Y?si=SihGrG1CDa-tZjMU</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/r4wU1I3SiWQ?si=_nanSUzSeYX_frDp" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/r4wU1I3SiWQ/hqdefault.jpg" alt="晶碩廣告" />
+          <div class="title">https://youtu.be/r4wU1I3SiWQ?si=_nanSUzSeYX_frDp</div>
+        </a>
+      </div>
+
+      <!-- 威特家電 -->
+      <div class="work-card">
+        <a href="https://youtu.be/fndwc7AgGmg?si=vW8ECo3ZRf9941Lc" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/fndwc7AgGmg/hqdefault.jpg" alt="威特家電" />
+          <div class="title">https://youtu.be/fndwc7AgGmg?si=vW8ECo3ZRf9941Lc</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/O_1_rzI9OoU?si=rjGczkg_ApR4Q50A" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/O_1_rzI9OoU/hqdefault.jpg" alt="威特家電" />
+          <div class="title">https://youtu.be/O_1_rzI9OoU?si=rjGczkg_ApR4Q50A</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/GvlaSDXBodY?si=5BxNVSjkGyiDdlCz" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/GvlaSDXBodY/hqdefault.jpg" alt="威特家電" />
+          <div class="title">https://youtu.be/GvlaSDXBodY?si=5BxNVSjkGyiDdlCz</div>
+        </a>
+      </div>
+
+      <!-- 紀錄片 -->
+      <div class="work-card">
+        <a href="https://youtu.be/BCAwWGVTD2E?si=iIx_otkE-yE6ixzz" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/BCAwWGVTD2E/hqdefault.jpg" alt="紀錄片" />
+          <div class="title">https://youtu.be/BCAwWGVTD2E?si=iIx_otkE-yE6ixzz</div>
+        </a>
+      </div>
+
+    </div>
+
+    <h3 onclick="toggleSection('short-videos')" style="margin-top:1.5rem;">短影音作品 (點擊展開/收合) <span class="toggle-arrow">&#9654;</span></h3>
+    <div id="short-videos" class="works-grid hidden">
+      <!-- 晶碩光學 -->
+      <div class="work-card">
+        <a href="https://youtu.be/vjK-MM3QXr0?si=NHTVInJA4Fid8f_p" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/vjK-MM3QXr0/hqdefault.jpg" alt="短影音" />
+          <div class="title">https://youtu.be/vjK-MM3QXr0?si=NHTVInJA4Fid8f_p</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/TLX_JVxSE9Y?si=6zo1NvHOCrudKooq" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/TLX_JVxSE9Y/hqdefault.jpg" alt="短影音" />
+          <div class="title">https://youtu.be/TLX_JVxSE9Y?si=6zo1NvHOCrudKooq</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/Adzj0ABfdFI?si=eRI_GGScyaBxAyN9" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/Adzj0ABfdFI/hqdefault.jpg" alt="短影音" />
+          <div class="title">https://youtu.be/Adzj0ABfdFI?si=eRI_GGScyaBxAyN9</div>
+        </a>
+      </div>
+
+      <!-- 醫療類型 -->
+      <div class="work-card">
+        <a href="https://youtu.be/u1dw-ilHW5Q?si=4yfxc8VTPNlpTyFI" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/u1dw-ilHW5Q/hqdefault.jpg" alt="醫療類型" />
+          <div class="title">https://youtu.be/u1dw-ilHW5Q?si=4yfxc8VTPNlpTyFI</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/k9-ErHRryM8?si=CwlJVIa0BQYk8e0Z" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/k9-ErHRryM8/hqdefault.jpg" alt="醫療類型" />
+          <div class="title">https://youtu.be/k9-ErHRryM8?si=CwlJVIa0BQYk8e0Z</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/sSe6E0oG2SQ?si=oLpw9mz93XIvyWdt" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/sSe6E0oG2SQ/hqdefault.jpg" alt="醫療類型" />
+          <div class="title">https://youtu.be/sSe6E0oG2SQ?si=oLpw9mz93XIvyWdt</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/ToIVSLh6p40?si=2mIMbyRnAEHrYXHr" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/ToIVSLh6p40/hqdefault.jpg" alt="醫療類型" />
+          <div class="title">https://youtu.be/ToIVSLh6p40?si=2mIMbyRnAEHrYXHr</div>
+        </a>
+      </div>
+
+      <!-- 綜合型短影音類型 -->
+      <div class="work-card">
+        <a href="https://youtu.be/dnpDsgkfYug?si=8b3wf8XsLlo7xVCY" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/dnpDsgkfYug/hqdefault.jpg" alt="綜合型短影音" />
+          <div class="title">https://youtu.be/dnpDsgkfYug?si=8b3wf8XsLlo7xVCY</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/uwbmymcdsmo?si=V1zPqj2_W0nb0g7j" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/uwbmymcdsmo/hqdefault.jpg" alt="綜合型短影音" />
+          <div class="title">https://youtu.be/uwbmymcdsmo?si=V1zPqj2_W0nb0g7j</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/aO7pv9fVMOQ?si=METxKWzFu_kYhKAG" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/aO7pv9fVMOQ/hqdefault.jpg" alt="綜合型短影音" />
+          <div class="title">https://youtu.be/aO7pv9fVMOQ?si=METxKWzFu_kYhKAG</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/WxgYW9oQ_iI?si=VBAKQg_dPecDrdmv" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/WxgYW9oQ_iI/hqdefault.jpg" alt="綜合型短影音" />
+          <div class="title">https://youtu.be/WxgYW9oQ_iI?si=VBAKQg_dPecDrdmv</div>
+        </a>
+      </div>
+      <div class="work-card">
+        <a href="https://youtu.be/WlUdOJ10F4o?si=5gY6IYwpf1wIrDGc" target="_blank" rel="noopener noreferrer">
+          <img src="https://img.youtube.com/vi/WlUdOJ10F4o/hqdefault.jpg" alt="綜合型短影音" />
+          <div class="title">https://youtu.be/WlUdOJ10F4o?si=5gY6IYwpf1wIrDGc</div>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="media">
+    <h2>完整影音區</h2>
+    <div>
+      <p><a href="https://reurl.cc/93jEed" target="_blank" rel="noopener noreferrer">影音作品</a></p>
+      <p><a href="https://reurl.cc/zDv89a" target="_blank" rel="noopener noreferrer">短影音作品</a></p>
+      <p><a href="https://reurl.cc/GAyQqZ" target="_blank" rel="noopener noreferrer">平面作品集</a></p>
+    </div>
+  </section>
+
+</main>
+
+<footer id="contact">
+  <h2>聯絡我</h2>
+  <p>📧 Email: <a href="mailto:workpure01@gmail.com">workpure01@gmail.com</a></p>
+  <p>📞 0985-431-526</p>
+  <p>📍 新北市中和區</p>
+</footer>
+
+<script>
+// 導覽列平滑滾動
+document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+  anchor.addEventListener('click', function(e){
+    e.preventDefault();
+    document.querySelector(this.getAttribute('href')).scrollIntoView({behavior:'smooth'});
+  });
+});
+
+// 卡片滾動淡入動畫
+function handleScroll(){
+  document.querySelectorAll('.work-card').forEach(card=>{
+    const rect = card.getBoundingClientRect();
+    if(rect.top < window.innerHeight - 50) card.classList.add('visible');
+  });
+}
+window.addEventListener('scroll', handleScroll);
+handleScroll();
+
+// 作品集子區塊展開/收合
+function toggleSection(id){
+  var section = document.getElementById(id);
+  section.classList.toggle('hidden');
+}
+</script>
+</body>
+</html>
